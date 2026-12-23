@@ -30,6 +30,10 @@ jobs:
         run: |
           sudo safaridriver --enable || safaridriver --enable || true
           nohup safaridriver --port 4444 > /tmp/safaridriver.log 2>&1 &
+          sleep 2
+          if ! curl -sf http://127.0.0.1:4444/status > /dev/null; then
+            nohup safaridriver -p 4444 > /tmp/safaridriver2.log 2>&1 &
+          fi
           for i in $(seq 1 20); do
             if curl -sf http://127.0.0.1:4444/status > /dev/null; then echo "safaridriver UP"; break; fi
             sleep 2
