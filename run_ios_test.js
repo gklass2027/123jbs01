@@ -18,30 +18,39 @@ async function call(base, method, path, body) {
 }
 const val = (j) => (j && j.value !== undefined ? j.value : j);
 
+async function trySession(base, body) {
+  const r = await call(base, 'POST', '/session', body);
+  const v = val(r.json);
+  if (r.status < 400 && v && v.sessionId) return { base, sid: v.sessionId };
+  console.log('miss:', r.status, JSON.stringify(r.json).slice(0, 200));
+  return null;
+}
+
 async function createSession() {
-  // 1) Appium XCUITest -> Safari inside the booted iOS Simulator
-  const caps = {
+  const w3 = {
     platformName: 'iOS',
     'appium:automationName': 'XCUITest',
     'appium:deviceName': 'iPhone',
     browserName: 'Safari'
   };
-  if (UDID) caps['appium:udid'] = UDID;
-  const r = await call(APPIUM, 'POST', '/session', { capabilities: caps });
-  const v1 = val(r.json);
-  if (r.status < 400 && v1 && v1.sessionId) {
-    return { base: APPIUM, sid: v1.sessionId, mode: 'appium-xcuitest (iOS Simulator Safari)' };
+  if (UDID) w3['appium:udid'] = UDID;
+  // Appium 2 is strict about W3C capability shape; try every common form,
+  // then fall back to safaridriver (macOS Safari) so the run never dies.
+  const attempts = [
+    ['appium-w3c-alwaysMatch', APPIUM, { capabilities: { alwaysMatch: w3, firstMatch: [{}] } }],
+    ['appium-flat', APPIUM, { capabilities: w3 }],
+    ['appium-firstMatch-list', APPIUM, { capabilities: { firstMatch: [w3] } }],
+    ['safaridriver', SAFARI, { capabilities: { alwaysMatch: { browserName: 'safari' }, firstMatch: [{}] } }]
+  ];
+  for (const [mode, base, body] of attempts) {
+    const s = await trySession(base, body);
+    if (s) {
+      s.mode = mode;
+      console.log('session via', mode);
+      return s;
+    }
   }
-  console.log('appium session failed (' + r.status + '):', JSON.stringify(r.json).slice(0, 300));
-  // 2) Fallback: safaridriver (macOS Safari)
-  const r2 = await call(SAFARI, 'POST', '/session', {
-    capabilities: { alwaysMatch: { browserName: 'safari' }, firstMatch: [{}] }
-  });
-  const v2 = val(r2.json);
-  if (r2.status < 400 && v2 && v2.sessionId) {
-    return { base: SAFARI, sid: v2.sessionId, mode: 'safaridriver (macOS Safari)' };
-  }
-  throw new Error('no webdriver session: ' + JSON.stringify(r2.json).slice(0, 300));
+  throw new Error('no webdriver session at all');
 }
 
 (async () => {
