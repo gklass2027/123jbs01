@@ -1,0 +1,57 @@
+{
+ "generated": "2026-12-24",
+ "source": "ios-cloud-exploit-test session 2026-12-24",
+ "attack_chain": [
+  "RCE JSC (WebKit)",
+  "heap spray",
+  "PAC bypass",
+  "sandbox escape",
+  "kernel XNU",
+  "exfil tunnel"
+ ],
+ "surface": "Safari/WebKit only",
+ "probes": {
+  "2": "JIT ratio >1.35 = active",
+  "6": "eval origin audit",
+  "7": "fingerprint components (4 found)",
+  "8": "deep interfaces 3/5 open"
+ },
+ "baseline_audit": {
+  "score": 100,
+  "grade": "A",
+  "beacon_bytes": 538,
+  "webkit": "27.2"
+ },
+ "defense_layers": 6,
+ "residual_closed": [
+  "full message rows",
+  "call log",
+  "keychain values"
+ ],
+ "response_order": [
+  "isolate",
+  "audit",
+  "clean",
+  "DFU",
+  "re-audit"
+ ],
+ "formula": "smaller surface + signed channels + lower-value data + JB watch + ordered response",
+ "training": {
+  "trainer": "bundled unsloth CLI (studio/bin/unsloth.exe) + torch 2.13.0+cu130, RTX 5070 Ti sm120",
+  "base": "Qwen/Qwen3-0.6B",
+  "method": "QLoRA r16 alpha32, target q/k/v/o+gate/up/down",
+  "epochs": 4,
+  "steps": 20,
+  "batch": 1,
+  "grad_accum": 8,
+  "lr": 0.0002,
+  "max_seq": 384,
+  "loss_start": 4.4573,
+  "loss_end": 2.001,
+  "loss_mean": 2.9523,
+  "adapter_saved": "C:/Users/User/.unsloth/studio/outputs/out (copied to sandbox out/adapter)",
+  "merged_export": "sandbox out/merged (merged-16bit)",
+  "isolated": true,
+  "note": "eval base-vs-adapter: pending (scripts/eval_quiz.py)"
+ }
+}

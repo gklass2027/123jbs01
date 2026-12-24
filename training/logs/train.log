@@ -1,0 +1,111 @@
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+W1224 01:41:16.196000 16988 Lib\site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1224 01:41:16.339000 16988 Lib\site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+2026-12-24 01:41:28 [info     ] Transformers tier default (5.5.4) selected for unsloth/Qwen3-0.6B-unsloth-bnb-4bit (no match)
+2026-12-24 01:41:28 [info     ] Reading Qwen/Qwen3-0.6B config and tokenizer from unsloth/Qwen3-0.6B-unsloth-bnb-4bit, the repo Unsloth loads
+2026-12-24 01:41:28 [info     ] 
+Clearing GPU memory before training...
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+2026-12-24 01:41:28 [info     ] Cleaning unsloth compiled cache (preserving ['Unsloth*Trainer.py']): C:\Users\User\.unsloth\studio\compiled_cache
+2026-12-24 01:41:28 [info     ] Audio type: None, is_audio: False, is_audio_vlm: False
+2026-12-24 01:41:28 [info     ] Dataset has images: False, audio: False
+2026-12-24 01:41:28 [info     ] Using VLM path: False
+2026-12-24 01:41:28 [info     ] 
+Loading text model: Qwen/Qwen3-0.6B
+2026-12-24 01:41:28 [info     ] Using device_map='sequential' (1 GPU(s) visible)
+==((====))==  Unsloth 2026.12.15: Fast Qwen3 patching. Transformers: 5.5.4.
+   \\   /|    NVIDIA GeForce RTX 5070 Ti. Num GPUs = 1. Max memory: 15.894 GB. Platform: Windows.
+O^O/ \_/ \    Torch: 2.13.0+cu130. CUDA: 12.0. CUDA Toolkit: 13.0. Triton: 3.7.1
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = True]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Unsloth: offload_layers = 'auto': not needed, the model fits keeping 0.58 GiB free for training (LoRA rank 16 with adamw_8bit)
+2026-12-24 01:42:11 [info     ] Loaded text model
+2026-12-24 01:42:11 [info     ] Model loaded successfully
+2026-12-24 01:42:11 [info     ] Configuring LoRA adapters (r=16, alpha=32)...
+
+2026-12-24 01:42:11 [info     ] Gradient checkpointing: unsloth (type: str)
+
+2026-12-24 01:42:11 [info     ] Text model LoRA configuration:
+2026-12-24 01:42:11 [info     ]   - Target modules: ['q_proj', 'k_proj', 'v_proj', 'o_proj', 'gate_proj', 'up_proj', 'down_proj']
+
+[unsloth.import_fixes|WARNING]Unsloth: This torchao no longer ships LinearActivationQuantizedTensor, which peft's torchao LoRA dispatcher imports to run one isinstance check (cannot import name 'LinearActivationQuantizedTensor' from 'torchao.quantization' (C:\Users\User\.unsloth\studio\unsloth_studio\Lib\site-packages\torchao\quantization\__init__.py)), so that dispatcher raised for every LoRA layer. Unsloth now runs the same check against the subclasses this torchao does ship (AffineQuantizedTensor), so weights of those types still get peft's torchao LoRA layer and everything else gets an ordinary one. Only weights of the removed subclass cannot be matched; install `torchao<0.18` if you need those.
+Unsloth 2026.12.15 patched 28 layers with 28 QKV layers, 28 O layers and 28 MLP layers.
+Unsloth: compiling each transformer block as one region (Qwen3DecoderLayer).
+Unsloth: offload_layers = 'auto' swaps nothing: every GPU keeps the 0.87 GiB a 384-token step needs.
+2026-12-24 01:42:14 [info     ] LoRA adapters configured successfully
+
+2026-12-24 01:42:15 [info     ] Loaded 36 samples from local files
+
+2026-12-24 01:42:15 [info     ] [DEBUG] Dataset cache_files: [{'filename': 'C:\\Users\\User\\.unsloth\\studio\\sandbox\\__LOCALID_jh5Iawd\\.cache\\huggingface\\datasets\\json\\default-a233aa244282039f\\0.0.0\\95cd12cb79bdd40ece813ca76cc5f709067bfb719d56048dc7651d7403a4c3d2\\json-train.arrow'}]
+
+2026-12-24 01:42:15 [info     ] Formatting dataset with format_type='sharegpt'...
+
+2026-12-24 01:42:15 [info     ] 📝 Applying Unsloth chat template: qwen3
+2026-12-24 01:42:15 [info     ] Dataset formatted successfully (36 samples, chatml_messages)
+
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+2026-12-24 01:42:15 [info     ] Configuring data collator...
+
+2026-12-24 01:42:15 [info     ] [DEBUG] learning_rate from training_args: 0.0002 (type: float)
+
+2026-12-24 01:42:15 [info     ] [DEBUG] dataset_num_proc=None (is_audio=False, is_audio_vlm=False, _cuda_audio_used=False)
+2026-12-24 01:42:15 [info     ] Using warmup_steps: 5
+
+2026-12-24 01:42:15 [info     ] Training for 4 epochs
+
+2026-12-24 01:42:15 [info     ] No eval dataset — evaluation disabled
+
+2026-12-24 01:42:15 [info     ] Configuring text model training parameters
+
+2026-12-24 01:42:15 [info     ] Sequence packing: disabled
+
+2026-12-24 01:42:15 [info     ] Online tokenization: off (win32 spawns DataLoader workers)
+
+2026-12-24 01:42:15 [info     ] The configuration is: {'per_device_train_batch_size': 1, 'gradient_accumulation_steps': 8, 'num_train_epochs': 4, 'learning_rate': 0.0002, 'fp16': False, 'bf16': True, 'logging_steps': 1, 'weight_decay': 0.01, 'seed': 3407, 'output_dir': 'C:\\Users\\User\\.unsloth\\studio\\outputs\\out', 'report_to': 'none', 'disable_tqdm': True, 'include_num_input_tokens_seen': True, 'dataset_num_proc': None, 'max_seq_length': 384, 'gradient_checkpointing': True, 'dataloader_num_workers': 0, 'warmup_steps': 5, 'save_strategy': 'no', 'optim': 'adamw_8bit', 'lr_scheduler_type': 'linear', 'dataset_text_field': 'text', 'packing': False}
+2026-12-24 01:42:15 [info     ] Training configuration prepared
+
+🦥 Unsloth: Padding-free auto-enabled, enabling faster training.
+2026-12-24 01:42:16 [info     ] Trainer initialized
+
+2026-12-24 01:42:16 [info     ] Training on full sequences (including prompts)
+
+2026-12-24 01:42:16 [info     ] Starting training...
+
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None}.
+==((====))==  Unsloth - 2x faster free finetuning | Num GPUs used = 1
+   \\   /|    Num examples = 36 | Num Epochs = 4 | Total steps = 20
+O^O/ \_/ \    Batch size per device = 1 | Gradient accumulation steps = 8
+\        /    Data Parallel GPUs = 1 | Total batch size (1 x 8 x 1) = 8
+ "-____-"     Trainable parameters = 10,092,544 of 606,142,464 (1.67% trained)
+Unsloth: packed / padding-free rows run each transformer block uncompiled; only unpacked batches use the compiled blocks. Without flash varlen (T4, V100), UNSLOTH_PACKED_BLOCK_EFFICIENT=1 compiles them too (faster on small models; can raise peak memory).
+Unsloth: gradient checkpointing keeps 28 of 28 decoder layers' activations instead of recomputing them, using 2.88 GB of a 8.28 GB budget taken from free VRAM; shorter batches keep more. Cap it with UNSLOTH_GC_KEEP_MAX_GB = N (GB, or N% of the card), or recompute every layer with UNSLOTH_GC_KEEP_LAYERS = 0.
+2026-12-24 01:42:20 [info     ] trainer summary                epoch=0.2222222222222222 grad_norm=5.911172866821289 learning_rate=0.0 loss=4.774702072143555 num_input_tokens_seen=1206 train_runtime=3.8786 train_tokens_per_second=310.935
+2026-12-24 01:42:21 [info     ] trainer summary                epoch=0.4444444444444444 grad_norm=5.59854793548584 learning_rate=4e-05 loss=4.609064102172852 num_input_tokens_seen=2488 train_runtime=5.178 train_tokens_per_second=480.492
+2026-12-24 01:42:23 [info     ] trainer summary                epoch=0.6666666666666666 grad_norm=5.33928108215332 learning_rate=8e-05 loss=4.457319736480713 num_input_tokens_seen=3698 train_runtime=6.4152 train_tokens_per_second=576.446
+2026-12-24 01:42:24 [info     ] trainer summary                epoch=0.8888888888888888 grad_norm=4.497959136962891 learning_rate=0.00012 loss=4.045360088348389 num_input_tokens_seen=4957 train_runtime=7.5564 train_tokens_per_second=655.998
+2026-12-24 01:42:24 [info     ] trainer summary                epoch=1.0 grad_norm=3.252612590789795 learning_rate=0.00016 loss=3.7175052165985107 num_input_tokens_seen=5544 train_runtime=8.1398 train_tokens_per_second=681.097
+2026-12-24 01:42:25 [info     ] trainer summary                epoch=1.2222222222222223 grad_norm=2.239476203918457 learning_rate=0.0002 loss=3.4079105854034424 num_input_tokens_seen=6745 train_runtime=9.1116 train_tokens_per_second=740.262
+2026-12-24 01:42:26 [info     ] trainer summary                epoch=1.4444444444444444 grad_norm=2.606881856918335 learning_rate=0.0001866666666666667 loss=3.2420644760131836 num_input_tokens_seen=7992 train_runtime=10.3468 train_tokens_per_second=772.412
+2026-12-24 01:42:28 [info     ] trainer summary                epoch=1.6666666666666665 grad_norm=2.1083500385284424 learning_rate=0.00017333333333333334 loss=2.948404550552368 num_input_tokens_seen=9235 train_runtime=11.6263 train_tokens_per_second=794.319
+2026-12-24 01:42:29 [info     ] trainer summary                epoch=1.8888888888888888 grad_norm=1.9923356771469116 learning_rate=0.00016 loss=2.833909511566162 num_input_tokens_seen=10442 train_runtime=12.5608 train_tokens_per_second=831.319
+2026-12-24 01:42:29 [info     ] trainer summary                epoch=2.0 grad_norm=2.0972468852996826 learning_rate=0.00014666666666666666 loss=2.7503981590270996 num_input_tokens_seen=11088 train_runtime=13.0052 train_tokens_per_second=852.58
+2026-12-24 01:42:30 [info     ] trainer summary                epoch=2.2222222222222223 grad_norm=1.8265221118927002 learning_rate=0.00013333333333333334 loss=2.4345619678497314 num_input_tokens_seen=12275 train_runtime=13.9293 train_tokens_per_second=881.237
+2026-12-24 01:42:31 [info     ] trainer summary                epoch=2.4444444444444446 grad_norm=1.8491430282592773 learning_rate=0.00012 loss=2.4670143127441406 num_input_tokens_seen=13458 train_runtime=14.8627 train_tokens_per_second=905.491
+2026-12-24 01:42:32 [info     ] trainer summary                epoch=2.6666666666666665 grad_norm=1.6929749250411987 learning_rate=0.00010666666666666667 loss=2.430211067199707 num_input_tokens_seen=14767 train_runtime=15.7947 train_tokens_per_second=934.936
+2026-12-24 01:42:33 [info     ] trainer summary                epoch=2.888888888888889 grad_norm=1.6238269805908203 learning_rate=9.333333333333334e-05 loss=2.3249073028564453 num_input_tokens_seen=16019 train_runtime=16.7417 train_tokens_per_second=956.83
+2026-12-24 01:42:33 [info     ] trainer summary                epoch=3.0 grad_norm=1.8604836463928223 learning_rate=8e-05 loss=2.169409990310669 num_input_tokens_seen=16632 train_runtime=17.2289 train_tokens_per_second=965.354
+2026-12-24 01:42:34 [info     ] trainer summary                epoch=3.2222222222222223 grad_norm=1.3920071125030518 learning_rate=6.666666666666667e-05 loss=2.1891043186187744 num_input_tokens_seen=17833 train_runtime=18.1517 train_tokens_per_second=982.441
+2026-12-24 01:42:35 [info     ] trainer summary                epoch=3.4444444444444446 grad_norm=1.3588529825210571 learning_rate=5.333333333333333e-05 loss=2.053062677383423 num_input_tokens_seen=19027 train_runtime=18.9265 train_tokens_per_second=1005.31
+2026-12-24 01:42:36 [info     ] trainer summary                epoch=3.6666666666666665 grad_norm=1.395391583442688 learning_rate=4e-05 loss=2.092102527618408 num_input_tokens_seen=20284 train_runtime=19.6246 train_tokens_per_second=1033.603
+2026-12-24 01:42:36 [info     ] trainer summary                epoch=3.888888888888889 grad_norm=1.3593926429748535 learning_rate=2.6666666666666667e-05 loss=2.098036527633667 num_input_tokens_seen=21536 train_runtime=20.3234 train_tokens_per_second=1059.667
+2026-12-24 01:42:37 [info     ] trainer summary                epoch=4.0 grad_norm=1.8328131437301636 learning_rate=1.3333333333333333e-05 loss=2.000973701477051 num_input_tokens_seen=22176 train_runtime=20.6779 train_tokens_per_second=1072.447
+2026-12-24 01:42:37 [info     ] trainer summary                epoch=4.0 num_input_tokens_seen=22176 total_flos=59949711360000.0 train_loss=2.9523011445999146 train_runtime=20.6789 train_samples_per_second=6.964 train_steps_per_second=0.967
+2026-12-24 01:42:37 [info     ] training finished: mean train_loss=2.9523011445999146 over 20 steps
+Unsloth: Restored added_tokens_decoder metadata in C:\Users\User\.unsloth\studio\outputs\out\tokenizer_config.json.
+2026-12-24 01:42:37 [info     ] Patching adapter_config.json with unsloth_training_method='qlora'
+2026-12-24 01:42:37 [info     ] 
+Training completed! Model saved to C:\Users\User\.unsloth\studio\outputs\out
+
