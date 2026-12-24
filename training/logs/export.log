@@ -1,66 +1,0 @@
-2026-12-24 01:43:07 [info     ] ExportOrchestrator initialized (subprocess mode)
-Loading checkpoint: C:\Users\User\.unsloth\studio\outputs\out
-Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
-2026-12-24 01:43:08 [info     ] Spawning fresh export subprocess for 'C:\Users\User\.unsloth\studio\outputs\out'
-2026-12-24 01:43:08 [info     ] Export subprocess started (pid=41372)
-{"timestamp": "2026-12-24T00:43:09.334185Z", "level": "info", "event": "Resolved LoRA adapter 'C:\\Users\\User\\.unsloth\\studio\\outputs\\out' \u2192 base model 'unsloth/Qwen3-0.6B-unsloth-bnb-4bit'"}
-{"timestamp": "2026-12-24T00:43:09.645480Z", "level": "info", "event": "Transformers tier default (5.5.4) selected for unsloth/Qwen3-0.6B-unsloth-bnb-4bit (no match)"}
-{"timestamp": "2026-12-24T00:43:09.645857Z", "level": "info", "event": "Using default transformers (5.5.4) for C:\\Users\\User\\.unsloth\\studio\\outputs\\out"}
-{"timestamp": "2026-12-24T00:43:10.863879Z", "level": "info", "event": "SSM kernels resolved from model architecture: causal-conv1d=False mamba-ssm=False"}
-{"timestamp": "2026-12-24T00:43:10.935035Z", "level": "info", "event": "Triton available \u2014 torch.compile enabled"}
-2026-12-24 01:43:10 [info     ] export_progress                phase='Importing Unsloth...'
-Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
-🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
-W1224 01:43:16.182000 41372 Lib\site-packages\torch\utils\_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
-W1224 01:43:16.233000 41372 Lib\site-packages\torch\utils\_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
-🦥 Unsloth Zoo will now patch everything to make training faster!
-{"timestamp": "2026-12-24T00:43:21.549888Z", "level": "info", "event": "Export subprocess loaded transformers 5.5.4"}
-{"timestamp": "2026-12-24T00:43:21.552231Z", "level": "info", "event": "InferenceOrchestrator initialized (subprocess mode)"}
-{"timestamp": "2026-12-24T00:43:21.596501Z", "level": "info", "event": "Detected base model from adapter_config.json: unsloth/Qwen3-0.6B-unsloth-bnb-4bit"}
-{"timestamp": "2026-12-24T00:43:21.601937Z", "level": "info", "event": "Loaded default model defaults from C:\\Users\\User\\.unsloth\\studio\\unsloth_studio\\Lib\\site-packages\\studio\\backend\\assets\\configs\\model_defaults\\default.yaml"}
-{"timestamp": "2026-12-24T00:43:21.727931Z", "level": "info", "event": "Loaded model defaults from C:\\Users\\User\\.unsloth\\studio\\unsloth_studio\\Lib\\site-packages\\studio\\backend\\assets\\configs\\model_defaults\\qwen\\unsloth_Qwen3-0.6B.yaml (via mapping 'unsloth/Qwen3-0.6B-unsloth-bnb-4bit')"}
-{"timestamp": "2026-12-24T00:43:22.816342Z", "level": "info", "event": "Loading checkpoint: C:\\Users\\User\\.unsloth\\studio\\outputs\\out"}
-{"timestamp": "2026-12-24T00:43:22.816501Z", "level": "info", "event": "Starting memory cleanup..."}
-{"timestamp": "2026-12-24T00:43:22.816530Z", "level": "info", "event": "Memory cleanup completed successfully"}
-2026-12-24 01:43:22 [info     ] export_progress                phase='Loading checkpoint: C:\\Users\\User\\.unsloth\\studio\\outputs\\out'
-{"timestamp": "2026-12-24T00:43:22.826252Z", "level": "info", "event": "Detected base model from adapter_config.json: unsloth/Qwen3-0.6B-unsloth-bnb-4bit"}
-{"timestamp": "2026-12-24T00:43:23.007200Z", "level": "info", "event": "Transformers tier default (5.5.4) selected for unsloth/Qwen3-0.6B-unsloth-bnb-4bit (no match)"}
-{"timestamp": "2026-12-24T00:43:23.185915Z", "level": "info", "event": "Loading as text model..."}
-Unsloth: Host RAM is nearly full, so gradient checkpointing offload buffers that do not fit use pageable memory. Training continues; set UNSLOTH_GC_PINNED_MAX_GB to set a fixed pinned cap instead.
-==((====))==  Unsloth 2026.12.15: Fast Qwen3 patching. Transformers: 5.5.4.
-   \\   /|    NVIDIA GeForce RTX 5070 Ti. Num GPUs = 1. Max memory: 15.894 GB. Platform: Windows.
-O^O/ \_/ \    Torch: 2.13.0+cu130. CUDA: 12.0. CUDA Toolkit: 13.0. Triton: 3.7.1
-\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = True]
- "-____-"     Free license: http://github.com/unslothai/unsloth
-Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
-Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 1121.02it/s]
-[unsloth.import_fixes|WARNING]Unsloth: This torchao no longer ships LinearActivationQuantizedTensor, which peft's torchao LoRA dispatcher imports to run one isinstance check (cannot import name 'LinearActivationQuantizedTensor' from 'torchao.quantization' (C:\Users\User\.unsloth\studio\unsloth_studio\Lib\site-packages\torchao\quantization\__init__.py)), so that dispatcher raised for every LoRA layer. Unsloth now runs the same check against the subclasses this torchao does ship (AffineQuantizedTensor), so weights of those types still get peft's torchao LoRA layer and everything else gets an ordinary one. Only weights of the removed subclass cannot be matched; install `torchao<0.18` if you need those.
-Unsloth 2026.12.15 patched 28 layers with 28 QKV layers, 28 O layers and 28 MLP layers.
-Unsloth: compiling each transformer block as one region (Qwen3DecoderLayer).
-{"timestamp": "2026-12-24T00:43:25.851344Z", "level": "info", "event": "Successfully loaded Text model (PEFT Adapter)"}
-{"timestamp": "2026-12-24T00:43:25.851478Z", "level": "info", "event": "Export subprocess ready, entering command loop"}
-2026-12-24 01:43:25 [info     ] Checkpoint 'C:\Users\User\.unsloth\studio\outputs\out' loaded in subprocess
-Loaded Text model (PEFT Adapter) successfully
-Exporting as merged-16bit...
-{"timestamp": "2026-12-24T00:43:25.852761Z", "level": "info", "event": "Received command: export"}
-{"timestamp": "2026-12-24T00:43:25.877881Z", "level": "info", "event": "Saving merged model locally to: C:\\Users\\User\\.unsloth\\studio\\sandbox\\__LOCALID_jh5Iawd\\training-sandbox\\out\\merged"}
-2026-12-24 01:43:25 [info     ] export_progress                phase='Exporting merged model (16-bit (FP16))...'
-Unsloth: Downloading `unsloth/Qwen3-0.6B` into the Hugging Face cache so future exports skip the 1.1GB download...
-Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s]Fetching 1 files: 100%|██████████| 1/1 [01:11<00:00, 71.17s/it]Fetching 1 files: 100%|██████████| 1/1 [01:11<00:00, 71.17s/it]
-Unsloth: Restored added_tokens_decoder metadata in C:\Users\User\.unsloth\studio\sandbox\__LOCALID_jh5Iawd\training-sandbox\out\merged\tokenizer_config.json.
-Found HuggingFace hub cache directory: C:\Users\User\.unsloth\studio\sandbox\__LOCALID_jh5Iawd\.cache\huggingface\hub
-Checking cache directory for required files...
-Unsloth: Copying 1 files from cache to `C:\Users\User\.unsloth\studio\sandbox\__LOCALID_jh5Iawd\training-sandbox\out\merged`:   0%|          | 0/1 [00:00<?, ?it/s]Successfully copied all 1 files from cache to `C:\Users\User\.unsloth\studio\sandbox\__LOCALID_jh5Iawd\training-sandbox\out\merged`
-Unsloth: Copying 1 files from cache to `C:\Users\User\.unsloth\studio\sandbox\__LOCALID_jh5Iawd\training-sandbox\out\merged`: 100%|██████████| 1/1 [00:00<00:00, 6967.28it/s]
-Checking cache directory for required files...
-Cache check failed: tokenizer.model not found in local cache.
-Unsloth: Preparing safetensor model files:   0%|          | 0/1 [00:00<?, ?it/s]Not all required files found in cache. Will proceed with downloading.
-Unsloth: Preparing safetensor model files: 100%|██████████| 1/1 [00:00<00:00, 1646.76it/s]
-Note: tokenizer.model not found (this is OK for non-SentencePiece models)
-Unsloth: Merging weights into 16bit:   0%|          | 0/1 [00:00<?, ?it/s]Unsloth: Merging weights into 16bit: 100%|██████████| 1/1 [00:02<00:00,  2.18s/it]Unsloth: Merging weights into 16bit: 100%|██████████| 1/1 [00:02<00:00,  2.18s/it]
-Unsloth: Merge process complete. Saved to `C:\Users\User\.unsloth\studio\sandbox\__LOCALID_jh5Iawd\training-sandbox\out\merged`
-{"timestamp": "2026-12-24T00:44:41.840622Z", "level": "info", "event": "Detected base model from adapter_config.json: unsloth/Qwen3-0.6B-unsloth-bnb-4bit"}
-{"timestamp": "2026-12-24T00:44:41.841395Z", "level": "info", "event": "Wrote export metadata to C:\\Users\\User\\.unsloth\\studio\\sandbox\\__LOCALID_jh5Iawd\\training-sandbox\\out\\merged\\export_metadata.json"}
-{"timestamp": "2026-12-24T00:44:41.844394Z", "level": "info", "event": "Model saved successfully to C:\\Users\\User\\.unsloth\\studio\\sandbox\\__LOCALID_jh5Iawd\\training-sandbox\\out\\merged"}
-Model exported successfully
-Saved to: C:\Users\User\.unsloth\studio\sandbox\__LOCALID_jh5Iawd\training-sandbox\out\merged
