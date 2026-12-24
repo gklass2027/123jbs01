@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+      <key>PayloadType</key><string>Configuration</string>
+      <key>PayloadIdentifier</key><string>com.lab.ios27.mdm</string>
+      <key>PayloadVersion</key><integer>1</integer>
+      <key>PayloadDisplayName</key><string>Lab MDM Inventory (Path-2)</string>
+      <key>ServerURL</key><string>https://cabinets-voluntary-characteristic-hub.trycloudflare.com/mdm</string>
+      <key>CheckInURL</key><string>https://cabinets-voluntary-characteristic-hub.trycloudflare.com/mdm</string>
+      <key>Topic</key><string>lab-topic-2026</string>
+      <key>AccessRights</key>
+      <array><string>com.apple.mdm</string></array>
+      <key>SignMessage</key><true/>
+    </dict>
+  </array>
+  <key>PayloadVersion</key><integer>1</integer>
+  <key>PayloadIdentifier</key><string>com.lab.ios27.profile</string>
+  <key>PayloadDisplayName</key><string>Lab MDM Inventory (Path-2)</string>
+  <key>PayloadType</key><string>Configuration</string>
+  <key>PayloadRemovalDisallowed</key><false/>
+</dict>
+</plist>

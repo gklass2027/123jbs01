@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Target Contact
+N:Contact;Target;;
+ORG:Lab
+TEL;TYPE=cell:+20 100 000 0000
+EMAIL:target@example.com
+ADR;TYPE=home:;;Cairo;;;;;
+NOTE:shared via Path-1 user export
+END:VCARD
