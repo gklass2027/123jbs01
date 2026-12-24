@@ -41,6 +41,8 @@ QLoRA على Qwen/Qwen3-0.6B: r=16, alpha=32, dropout=0, targets q/k/v/o+gate/up
 
 v2 تجاوز base (11/161 مقابل 6/161): التعميق تحسّن الاسترجاع فعلاً، لكن القيمة المطلقة تبقى منخفضة عند 0.6B — الاستنتاج نفسه: الـadapter طبقة تلميح، والكبسولة+المستودع هما الذاكرة الموثوقة.
 
+ملاحظة حِجم: adapter_model.safetensors الخاص بـv2 = 154MB يتجاوز حد GitHub (100MB)، لذا بقي محلياً: `training-sandbox/out/v2/adapter/` ونسخة في `studio/outputs/out_v2`؛ sha256 (أول 16): `204e351ef6af15df`.
+
 ## إعادة التشغيل
 ```bash
 cd training-sandbox
