@@ -1,0 +1,691 @@
+{
+ "jb-checkra1n": [
+  {
+   "name": "palera1n/palera1n",
+   "stars": 6781,
+   "updated": "2026-12-18",
+   "desc": "Jailbreak for A8 through A11, T2 devices, on iOS/iPadOS/tvOS 15.0, bridgeOS 5.0 and higher.",
+   "url": "https://github.com/palera1n/palera1n"
+  },
+  {
+   "name": "checkra1n/PongoOS",
+   "stars": 2806,
+   "updated": "2025-07-03",
+   "desc": "pongoOS",
+   "url": "https://github.com/checkra1n/PongoOS"
+  },
+  {
+   "name": "checkra1n/BugTracker",
+   "stars": 738,
+   "updated": "2021-04-29",
+   "desc": "checkra1n bug tracker",
+   "url": "https://github.com/checkra1n/BugTracker"
+  },
+  {
+   "name": "foxlet/bootra1n",
+   "stars": 737,
+   "updated": "2020-11-04",
+   "desc": "Just enough Linux for checkra1n.",
+   "url": "https://github.com/foxlet/bootra1n"
+  },
+  {
+   "name": "asineth0/checkn1x",
+   "stars": 625,
+   "updated": "2023-01-11",
+   "desc": "Light (~50MB) images for jailbreaking iOS devices",
+   "url": "https://github.com/asineth0/checkn1x"
+  },
+  {
+   "name": "jsherman212/xnuspy",
+   "stars": 607,
+   "updated": "2021-10-06",
+   "desc": "an iOS kernel function hooking framework for checkra1n'able devices",
+   "url": "https://github.com/jsherman212/xnuspy"
+  },
+  {
+   "name": "Toni-d-e-v/Aurora-Icloud-bypass",
+   "stars": 490,
+   "updated": "2024-12-12",
+   "desc": "Free set of tools and scripts for unlocking older IOS devices using checkra1n and python",
+   "url": "https://github.com/Toni-d-e-v/Aurora-Icloud-bypass"
+  },
+  {
+   "name": "adrianjagielak/icloud-12.5.1-bypass",
+   "stars": 376,
+   "updated": "2026-10-17",
+   "desc": "iCloud Activation iOS 12.5.1 bypass tool for macOS (iOS 12.4, iOS 12.4+, iOS 12.5, iOS 12.5+, iOS 12.5.1, iOS 12.5.2, iOS 12.5.3, iOS 12.5.4, iOS 12.5",
+   "url": "https://github.com/adrianjagielak/icloud-12.5.1-bypass"
+  }
+ ],
+ "jb-palera1n": [
+  {
+   "name": "palera1n/palera1n",
+   "stars": 6781,
+   "updated": "2026-12-18",
+   "desc": "Jailbreak for A8 through A11, T2 devices, on iOS/iPadOS/tvOS 15.0, bridgeOS 5.0 and higher.",
+   "url": "https://github.com/palera1n/palera1n"
+  },
+  {
+   "name": "londek/ipadecrypt",
+   "stars": 829,
+   "updated": "2026-12-14",
+   "desc": "\ud83d\udd13 ipadecrypt is an open-source tool for downloading, patching and decrypting .ipa's with minimal user intervention on palera1n and dopamine jailbreaks",
+   "url": "https://github.com/londek/ipadecrypt"
+  },
+  {
+   "name": "palera1n/palen1x",
+   "stars": 598,
+   "updated": "2026-11-21",
+   "desc": "Mini linux ISO that lets you install palera1n.",
+   "url": "https://github.com/palera1n/palen1x"
+  },
+  {
+   "name": "palera1n/palera1n-c",
+   "stars": 326,
+   "updated": "2023-03-13",
+   "desc": "palera1n written in C",
+   "url": "https://github.com/palera1n/palera1n-c"
+  },
+  {
+   "name": "palera1n/loader",
+   "stars": 175,
+   "updated": "2026-08-01",
+   "desc": "Loader application for palera1n.",
+   "url": "https://github.com/palera1n/loader"
+  },
+  {
+   "name": "roothide/Palera1n-roothide",
+   "stars": 134,
+   "updated": "2026-10-25",
+   "desc": "palera1n(roothide) aka palehide for ios15.0 to ios18.99999 on arm64 devices",
+   "url": "https://github.com/roothide/Palera1n-roothide"
+  },
+  {
+   "name": "i3T4AN/LIBRE-HACKTIVATOR_iOS_12-16",
+   "stars": 130,
+   "updated": "2026-03-13",
+   "desc": "Open-source iOS 12\u201316 bypass toolkit for MDM bypass, activation lock bypass, iCloud bypass, setup.app bypass, and enrollment bypass on checkm8-vulnera",
+   "url": "https://github.com/i3T4AN/LIBRE-HACKTIVATOR_iOS_12-16"
+  },
+  {
+   "name": "palera1n/repo.palera.in",
+   "stars": 84,
+   "updated": "2026-12-02",
+   "desc": "Palera1n's essentials repository.",
+   "url": "https://github.com/palera1n/repo.palera.in"
+  }
+ ],
+ "jb-dopamine": [
+  {
+   "name": "opa334/Dopamine",
+   "stars": 7685,
+   "updated": "2026-12-22",
+   "desc": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
+   "url": "https://github.com/opa334/Dopamine"
+  },
+  {
+   "name": "londek/ipadecrypt",
+   "stars": 829,
+   "updated": "2026-12-14",
+   "desc": "\ud83d\udd13 ipadecrypt is an open-source tool for downloading, patching and decrypting .ipa's with minimal user intervention on palera1n and dopamine jailbreaks",
+   "url": "https://github.com/londek/ipadecrypt"
+  },
+  {
+   "name": "owngoal-dev/Relaxin",
+   "stars": 199,
+   "updated": "2026-08-17",
+   "desc": "Relaxin is a RootHide jailbreak.",
+   "url": "https://github.com/owngoal-dev/Relaxin"
+  },
+  {
+   "name": "EolnMsuk/AntiDarkSword",
+   "stars": 139,
+   "updated": "2026-11-20",
+   "desc": "An iOS jailbreak tweak that hardens vulnerable devices against WebKit RCE and iMessage zero-click exploits.",
+   "url": "https://github.com/EolnMsuk/AntiDarkSword"
+  },
+  {
+   "name": "34306/HuyJIT-ModMenu",
+   "stars": 112,
+   "updated": "2024-07-13",
+   "desc": "Huy JIT Mod Menu is a template menu for iOS that supported patching offsets/hexes for Non-jailbreak with JIT and fix patch for Dopamine jailbreak usin",
+   "url": "https://github.com/34306/HuyJIT-ModMenu"
+  },
+  {
+   "name": "BesiktasliSeba/MacStatusBarAndDock",
+   "stars": 45,
+   "updated": "2026-12-23",
+   "desc": "A MacBook-style desktop for your jailbroken iPad. Menu bar with app menus, Mac windows on the window engine you choose, Mission Control with desktops,",
+   "url": "https://github.com/BesiktasliSeba/MacStatusBarAndDock"
+  },
+  {
+   "name": "guacforlife/ReynardDefault",
+   "stars": 33,
+   "updated": "2026-10-09",
+   "desc": "Redirects Safari URL opens to Reynard browser. Jailbreak tweak for Dopamine/Roothide.",
+   "url": "https://github.com/guacforlife/ReynardDefault"
+  },
+  {
+   "name": "iOSGuides/installing-dopamine",
+   "stars": 28,
+   "updated": "2024-06-26",
+   "desc": "Dopamine 2.0 Jailbreak for iOS 15.0 - iOS 16.6.1 - Full Guide",
+   "url": "https://github.com/iOSGuides/installing-dopamine"
+  }
+ ],
+ "webkit": [
+  {
+   "name": "EolnMsuk/AntiDarkSword",
+   "stars": 139,
+   "updated": "2026-11-20",
+   "desc": "An iOS jailbreak tweak that hardens vulnerable devices against WebKit RCE and iMessage zero-click exploits.",
+   "url": "https://github.com/EolnMsuk/AntiDarkSword"
+  },
+  {
+   "name": "0xjohnnydev/WebKit-UAF-ANGLE-OOB-Analysis",
+   "stars": 121,
+   "updated": "2026-08-27",
+   "desc": "Analysis of CVE-2025-43529 (WebKit UAF) + CVE-2025-14174 (ANGLE OOB) exploit chain - iOS Safari",
+   "url": "https://github.com/0xjohnnydev/WebKit-UAF-ANGLE-OOB-Analysis"
+  },
+  {
+   "name": "Billy-Ellis/coruna-buffout",
+   "stars": 49,
+   "updated": "2026-03-20",
+   "desc": "A work-in-progress re-implementation of the buffout WebKit exploit used in the 'Coruna' iOS spyware",
+   "url": "https://github.com/Billy-Ellis/coruna-buffout"
+  },
+  {
+   "name": "JGoyd/Glass-Cage-iOS18-CVE-2025-24085-CVE-2025-24201",
+   "stars": 44,
+   "updated": "2026-01-11",
+   "desc": "Glass Cage is a zero-click PNG-based RCE chain in iOS 18.2.1, bypassing LockDown mode protection by exploiting ImageIO (CVE-2025-43300), then WebKit(C",
+   "url": "https://github.com/JGoyd/Glass-Cage-iOS18-CVE-2025-24085-CVE-2025-24201"
+  },
+  {
+   "name": "bhideki/coruna",
+   "stars": 34,
+   "updated": "2026-03-25",
+   "desc": "Local hosting setup for the Coruna iOS WebKit exploit chain: staged JS loaders, F00DBEEF payload layout (manifest.json, bootstrap.dylib), loader harde",
+   "url": "https://github.com/bhideki/coruna"
+  },
+  {
+   "name": "userlandkernel/webkit-ios1201",
+   "stars": 8,
+   "updated": "2019-04-19",
+   "desc": "Regex exploit by Linus Henze, Mach-O loader by Luca Todesco, Technique by Niklas Baumstark, mach_swap by Ben Sparkes",
+   "url": "https://github.com/userlandkernel/webkit-ios1201"
+  },
+  {
+   "name": "MTJailed/MSF-Webkit-10.3",
+   "stars": 7,
+   "updated": "2017-10-17",
+   "desc": "A metasploit module for webkit exploits and PoC's targeting devices running iOS 10+",
+   "url": "https://github.com/MTJailed/MSF-Webkit-10.3"
+  },
+  {
+   "name": "PRODEVCORP/DarkSword-RCE",
+   "stars": 6,
+   "updated": "2026-04-09",
+   "desc": "iOS 18.4-18.6 Safari WebKit RCE exploit kit for security research",
+   "url": "https://github.com/PRODEVCORP/DarkSword-RCE"
+  }
+ ],
+ "iphone-forensics": [
+  {
+   "name": "as0ler/iphone-dataprotection",
+   "stars": 41,
+   "updated": "2019-01-06",
+   "desc": "Some useful tools for a iOS Forensics.",
+   "url": "https://github.com/as0ler/iphone-dataprotection"
+  },
+  {
+   "name": "silvexe/RepertIA",
+   "stars": 32,
+   "updated": "2026-12-18",
+   "desc": "Forensic analysis of disk images, smartphone extractions (iPhone, Android) and drone flight logs, with an optional local, offline AI assistant. Sleuth",
+   "url": "https://github.com/silvexe/RepertIA"
+  },
+  {
+   "name": "jilek/iPhone_Forensics",
+   "stars": 27,
+   "updated": "2021-08-30",
+   "desc": "Digital forensics on a complete OS data-image captured from an Apple iPhone. The collected evidence showed criminal conspiracy with intent to steal va",
+   "url": "https://github.com/jilek/iPhone_Forensics"
+  },
+  {
+   "name": "RLabs-Inc/ios-forensics-mcp",
+   "stars": 21,
+   "updated": "2025-04-24",
+   "desc": "iOS Forensics MCP Server for analyzing iPhone/iPad file systems",
+   "url": "https://github.com/RLabs-Inc/ios-forensics-mcp"
+  },
+  {
+   "name": "MetadataForensics/HEART_by_Metadata_Forensics",
+   "stars": 20,
+   "updated": "2026-12-17",
+   "desc": "This free tool parses Apple Health and Fitness Application data from Apple iPhone extractions in a forensic manner.",
+   "url": "https://github.com/MetadataForensics/HEART_by_Metadata_Forensics"
+  },
+  {
+   "name": "HexisForensics/HexisForensics",
+   "stars": 17,
+   "updated": "2026-12-21",
+   "desc": "Su\u00edte de extra\u00e7\u00e3o forense para Android, iPhone e armazenamento (ISO/IEC 27037).",
+   "url": "https://github.com/HexisForensics/HexisForensics"
+  },
+  {
+   "name": "kim-do-hyeon/iphone-forensics",
+   "stars": 16,
+   "updated": "2024-11-29",
+   "desc": "iPhone Forensics Tool",
+   "url": "https://github.com/kim-do-hyeon/iphone-forensics"
+  },
+  {
+   "name": "isaksamsten/iphonebackupbrowser-enhanced",
+   "stars": 11,
+   "updated": "2011-05-17",
+   "desc": "Update and improved backup and forensics tool for iDevice backups. Tested with iPhone's",
+   "url": "https://github.com/isaksamsten/iphonebackupbrowser-enhanced"
+  }
+ ],
+ "snapchat2": [
+  {
+   "name": "Snapchat/Valdi",
+   "stars": 16395,
+   "updated": "2026-12-22",
+   "desc": "Valdi is a cross-platform UI framework that delivers native performance without sacrificing developer velocity.",
+   "url": "https://github.com/Snapchat/Valdi"
+  },
+  {
+   "name": "khangich/machine-learning-interview",
+   "stars": 12884,
+   "updated": "2023-08-31",
+   "desc": "Machine Learning Interviews from FAANG, Snapchat, LinkedIn. I have offers from Snapchat, Coupang, Stitchfix etc. Blog: mlengineer.io.",
+   "url": "https://github.com/khangich/machine-learning-interview"
+  },
+  {
+   "name": "Snapchat/KeyDB",
+   "stars": 12498,
+   "updated": "2026-10-22",
+   "desc": "A Multithreaded Fork of Redis",
+   "url": "https://github.com/Snapchat/KeyDB"
+  },
+  {
+   "name": "AgriciDaniel/claude-ads",
+   "stars": 11991,
+   "updated": "2026-12-13",
+   "desc": "Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Re",
+   "url": "https://github.com/AgriciDaniel/claude-ads"
+  },
+  {
+   "name": "megadose/ignorant",
+   "stars": 2216,
+   "updated": "2024-07-27",
+   "desc": "ignorant allows you to check if a phone number is used on different sites like snapchat, instagram.",
+   "url": "https://github.com/megadose/ignorant"
+  },
+  {
+   "name": "Awalz/SwiftyCam",
+   "stars": 2114,
+   "updated": "2022-02-04",
+   "desc": "A Snapchat Inspired iOS Camera Framework written in Swift",
+   "url": "https://github.com/Awalz/SwiftyCam"
+  },
+  {
+   "name": "TowhidKashem/snapchat-clone",
+   "stars": 1143,
+   "updated": "2026-03-12",
+   "desc": "\ud83d\udc7b A Snapchat clone built with React and Redux. Written in Typescript. Styled with SASS. Tested with Cypress, Jest and Enzyme. Linted with Eslint and f",
+   "url": "https://github.com/TowhidKashem/snapchat-clone"
+  },
+  {
+   "name": "useragents/Snapchat-Snapscore-Botter",
+   "stars": 924,
+   "updated": "2025-06-25",
+   "desc": "\ud83c\udf1f Get MILLIONS of snapscore",
+   "url": "https://github.com/useragents/Snapchat-Snapscore-Botter"
+  }
+ ],
+ "snapchat3": [
+  {
+   "name": "Snapchat/Valdi",
+   "stars": 16395,
+   "updated": "2026-12-22",
+   "desc": "Valdi is a cross-platform UI framework that delivers native performance without sacrificing developer velocity.",
+   "url": "https://github.com/Snapchat/Valdi"
+  },
+  {
+   "name": "khangich/machine-learning-interview",
+   "stars": 12884,
+   "updated": "2023-08-31",
+   "desc": "Machine Learning Interviews from FAANG, Snapchat, LinkedIn. I have offers from Snapchat, Coupang, Stitchfix etc. Blog: mlengineer.io.",
+   "url": "https://github.com/khangich/machine-learning-interview"
+  },
+  {
+   "name": "Snapchat/KeyDB",
+   "stars": 12498,
+   "updated": "2026-10-22",
+   "desc": "A Multithreaded Fork of Redis",
+   "url": "https://github.com/Snapchat/KeyDB"
+  },
+  {
+   "name": "AgriciDaniel/claude-ads",
+   "stars": 11991,
+   "updated": "2026-12-13",
+   "desc": "Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Re",
+   "url": "https://github.com/AgriciDaniel/claude-ads"
+  },
+  {
+   "name": "megadose/ignorant",
+   "stars": 2216,
+   "updated": "2024-07-27",
+   "desc": "ignorant allows you to check if a phone number is used on different sites like snapchat, instagram.",
+   "url": "https://github.com/megadose/ignorant"
+  },
+  {
+   "name": "Awalz/SwiftyCam",
+   "stars": 2114,
+   "updated": "2022-02-04",
+   "desc": "A Snapchat Inspired iOS Camera Framework written in Swift",
+   "url": "https://github.com/Awalz/SwiftyCam"
+  },
+  {
+   "name": "TowhidKashem/snapchat-clone",
+   "stars": 1143,
+   "updated": "2026-03-12",
+   "desc": "\ud83d\udc7b A Snapchat clone built with React and Redux. Written in Typescript. Styled with SASS. Tested with Cypress, Jest and Enzyme. Linted with Eslint and f",
+   "url": "https://github.com/TowhidKashem/snapchat-clone"
+  },
+  {
+   "name": "useragents/Snapchat-Snapscore-Botter",
+   "stars": 924,
+   "updated": "2025-06-25",
+   "desc": "\ud83c\udf1f Get MILLIONS of snapscore",
+   "url": "https://github.com/useragents/Snapchat-Snapscore-Botter"
+  }
+ ],
+ "tiktok2": [
+  {
+   "name": "davidteather/TikTok-Api",
+   "stars": 6806,
+   "updated": "2026-11-28",
+   "desc": "The Unofficial TikTok API Wrapper In Python",
+   "url": "https://github.com/davidteather/TikTok-Api"
+  },
+  {
+   "name": "zerodytrash/TikTok-Live-Connector",
+   "stars": 2390,
+   "updated": "2026-12-10",
+   "desc": "TikTok LIVE API for Node.js: An unofficial library to receive live stream events (comments, gifts, etc.) in realtime from TikTok LIVE.",
+   "url": "https://github.com/zerodytrash/TikTok-Live-Connector"
+  },
+  {
+   "name": "szdc/tiktok-api",
+   "stars": 1297,
+   "updated": "2021-09-01",
+   "desc": "Unofficial API wrapper for TikTok",
+   "url": "https://github.com/szdc/tiktok-api"
+  },
+  {
+   "name": "ssovit/TikTok-API-PHP",
+   "stars": 149,
+   "updated": "2025-02-18",
+   "desc": "Unofficial TikTok API for PHP. Join our Discord server",
+   "url": "https://github.com/ssovit/TikTok-API-PHP"
+  },
+  {
+   "name": "emiliobarradas/tiktok-app-api",
+   "stars": 141,
+   "updated": "2022-02-11",
+   "desc": "\ud83c\udfb5 Unofficial TikTok Node.js API",
+   "url": "https://github.com/emiliobarradas/tiktok-app-api"
+  },
+  {
+   "name": "cyrus07424/tiktok4j",
+   "stars": 82,
+   "updated": "2026-12-23",
+   "desc": "Unofficial TikTok/DouYin API for Java",
+   "url": "https://github.com/cyrus07424/tiktok4j"
+  },
+  {
+   "name": "jonaskahn/unofficial-livecounts-api",
+   "stars": 27,
+   "updated": "2024-10-29",
+   "desc": "Unofficial API for Livecounts.io to retrieve live counts for users and videos on TikTok, YouTube, Twitter, Twitch, KickLive, Vlive, and Odysee",
+   "url": "https://github.com/jonaskahn/unofficial-livecounts-api"
+  },
+  {
+   "name": "ssovit/TikTok-Private-API-PHP",
+   "stars": 24,
+   "updated": "2024-09-19",
+   "desc": "Unofficial Access to Private TikTok API",
+   "url": "https://github.com/ssovit/TikTok-Private-API-PHP"
+  }
+ ],
+ "telegram-session": [
+  {
+   "name": "cirosantilli/china-dictatorship",
+   "stars": 3417,
+   "updated": "2026-02-05",
+   "desc": "\u53cd\u4e2d\u5171\u653f\u6cbb\u5ba3\u4f20\u5e93\u3002Anti Chinese government propaganda. \u4f4f\u5728\u4e2d\u56fd\u771f\u540d\u7528\u6237\u7684\u7f51\u53cb\u8bf7\u522b\u7ed9\u661f\u661f\uff0c\u4e0d\u7136\u4f60\u8981\u88ab\u8b66\u5bdf\u8bf7\u559d\u8336\u3002\u5e38\u89c1\u95ee\u7b54\u96c6\uff0c\u65b0\u95fb\u96c6\u548c\u996d\u5e97\u548c\u97f3\u4e50\u5efa\u8bae\u3002\u5350\u4e60\u4e07\u5c81\u5350\u3002\u51a0\u72b6\u75c5\u6bd2\u5ba1\u67e5\u90dd\u6d77\u4e1c\u65b0\u7586\u6539\u9020\u4e2d\u5fc3\u516d\u56db\u4e8b\u4ef6\u6cd5\u8f6e\u529f 996.ICU709\u5927\u6293\u6355\u5df4\u62ff\u9a6c\u6587\u4ef6\u9093\u5bb6\u8d35\u4f4e\u7aef\u4eba\u53e3\u897f\u85cf\u9a9a\u4e71\u3002",
+   "url": "https://github.com/cirosantilli/china-dictatorship"
+  },
+  {
+   "name": "overwirehq/claude-code-telegram",
+   "stars": 2847,
+   "updated": "2026-12-08",
+   "desc": "A powerful Telegram bot that provides remote access to Claude Code, enabling developers to interact with their projects from anywhere with full AI ass",
+   "url": "https://github.com/overwirehq/claude-code-telegram"
+  },
+  {
+   "name": "gege-circle/.github",
+   "stars": 2173,
+   "updated": "2025-10-04",
+   "desc": "\u8fd9\u91cc\u662fGitHub\u7684\u8349\u573a\uff0c\u4e5f\u662f\u6208\u6208\u5708\u7231\u597d\u8005\u7684\u4ea4\u6d41\u5730\uff0c\u4e3b\u8981\u8ba8\u8bba\u52a8\u6f2b\u3001\u6e38\u620f\u3001\u79d1\u6280\u3001\u4eba\u6587\u3001\u751f\u6d3b\u7b49\u6240\u6709\u8bdd\u9898\uff0c\u6b22\u8fce\u5404\u4f4d\u5c0f\u4f19\u4f34\u4eec\u5728\u6b64\u8ba8\u8bba\u8da3\u4e8b\u3002This is GitHub grassland, and the community place for Gege circle lovers, mainly disc",
+   "url": "https://github.com/gege-circle/.github"
+  },
+  {
+   "name": "ToiCF/CF-Workers-TGProxy",
+   "stars": 1487,
+   "updated": "2026-10-11",
+   "desc": "\u57fa\u4e8e Cloudflare Workers \u7684 Telegram Web/MTProto WebSocket \u4ee3\u7406\u4e2d\u7ee7\uff0c\u652f\u6301 bridge \u9274\u6743\u3001bootstrap/session \u4ee4\u724c\u3001\u591a lane WS \u590d\u7528\u3001AES-CTR \u52a0\u5bc6\u3001\u81ea\u5b9a\u4e49\u5e27\u3001\u6d41\u63a7\u4e0e\u4e25\u683c CSP\u3002",
+   "url": "https://github.com/ToiCF/CF-Workers-TGProxy"
+  },
+  {
+   "name": "UNLINEARITY/CLI-WeChat-Bridge",
+   "stars": 591,
+   "updated": "2026-12-20",
+   "desc": "Bridge WeChat, WeCom & Telegram to local Codex, Claude Code, OpenCode & Pi. Keep the native terminal experience & CLI options with bidirectional inter",
+   "url": "https://github.com/UNLINEARITY/CLI-WeChat-Bridge"
+  },
+  {
+   "name": "ultrasecurity/TeleKiller",
+   "stars": 461,
+   "updated": "2023-06-28",
+   "desc": "A Tools Session Hijacking And Stealer Local Passcode Telegram Windows",
+   "url": "https://github.com/ultrasecurity/TeleKiller"
+  },
+  {
+   "name": "cirosantilli/china-dictatroship-7",
+   "stars": 402,
+   "updated": "2026-02-05",
+   "desc": "\u53cd\u4e2d\u5171\u653f\u6cbb\u5ba3\u4f20\u5e93\u3002Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship \u7684\u5907\u4efdbackup. \u4f4f\u5728\u4e2d\u56fd\u771f\u540d\u7528\u6237\u7684\u7f51\u53cb\u8bf7\u522b\u7ed9\u661f\u661f\uff0c\u4e0d\u7136\u4f60\u8981\u88ab\u8b66\u5bdf\u8bf7\u559d\u8336\u3002\u5e38\u89c1\u95ee\u7b54\u96c6\uff0c\u65b0\u95fb\u96c6\u548c\u996d\u5e97\u548c\u97f3\u4e50",
+   "url": "https://github.com/cirosantilli/china-dictatroship-7"
+  },
+  {
+   "name": "six-ddc/ccbot",
+   "stars": 278,
+   "updated": "2026-07-08",
+   "desc": "Telegram \u2194 tmux bridge for Claude Code: 1 topic = 1 window = 1 session",
+   "url": "https://github.com/six-ddc/ccbot"
+  }
+ ],
+ "cookie-steal": [
+  {
+   "name": "vrikodar/Big-Papa",
+   "stars": 109,
+   "updated": "2022-03-07",
+   "desc": "Big-Papa is a remote cookie stealer which can then be used for session hijacking and Bypassing 2 Factor Authentication",
+   "url": "https://github.com/vrikodar/Big-Papa"
+  },
+  {
+   "name": "j0cirxle/hijacking_INST_Sessionid",
+   "stars": 3,
+   "updated": "2025-08-11",
+   "desc": "Instagram session hijacking malware that steals sessionid cookies via automated browser control and WebSocket communication.",
+   "url": "https://github.com/j0cirxle/hijacking_INST_Sessionid"
+  },
+  {
+   "name": "GH0STH4CKER/HijackSessionCookie",
+   "stars": 2,
+   "updated": "2023-09-04",
+   "desc": "Steal Document.cookie ",
+   "url": "https://github.com/GH0STH4CKER/HijackSessionCookie"
+  },
+  {
+   "name": "RahulHackz/iEatCookies",
+   "stars": 1,
+   "updated": "2021-05-31",
+   "desc": "A cookie stealer to do Session Hijacking with help of XSS vulnerability",
+   "url": "https://github.com/RahulHackz/iEatCookies"
+  },
+  {
+   "name": "harsh52/Programme_to_steal_Auth_cookies_in_CTFs-_Challenges",
+   "stars": 1,
+   "updated": "2018-07-16",
+   "desc": "CTF challenge solutions \u2014 cookie stealing and session hijacking techniques",
+   "url": "https://github.com/harsh52/Programme_to_steal_Auth_cookies_in_CTFs-_Challenges"
+  },
+  {
+   "name": "SyaiYesMom/Authentication-Security-Assessment-UDB-SSO",
+   "stars": 1,
+   "updated": "2026-06-08",
+   "desc": "Bot system created to perform Credential Harvesting (Student Username and Password) and Session Hijacking Bot (Cookie Stealing) from the website https",
+   "url": "https://github.com/SyaiYesMom/Authentication-Security-Assessment-UDB-SSO"
+  },
+  {
+   "name": "oglis22/CookieStealer",
+   "stars": 0,
+   "updated": "2024-08-01",
+   "desc": "\ud83d\udc7eSimple Cookie steal for Session Hijacking\ud83d\udc7e",
+   "url": "https://github.com/oglis22/CookieStealer"
+  },
+  {
+   "name": "NixieBytes/NixieCookieStealer",
+   "stars": 0,
+   "updated": "2022-02-04",
+   "desc": "NixieCookieStealer is a Simple PHP Code python for remote cookie stealing which then can be used for session hijacking ",
+   "url": "https://github.com/NixieBytes/NixieCookieStealer"
+  }
+ ],
+ "zeroclick": [
+  {
+   "name": "pathwaycom/serviette",
+   "stars": 58551,
+   "updated": "2026-11-10",
+   "desc": "A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway.",
+   "url": "https://github.com/pathwaycom/serviette"
+  },
+  {
+   "name": "eugeneyan/applied-ml",
+   "stars": 31096,
+   "updated": "2024-07-18",
+   "desc": "\ud83d\udcda Papers & tech blogs by companies sharing their work on data science & machine learning in production.",
+   "url": "https://github.com/eugeneyan/applied-ml"
+  },
+  {
+   "name": "keon/awesome-nlp",
+   "stars": 19226,
+   "updated": "2026-12-17",
+   "desc": ":book: A curated list of resources dedicated to Natural Language Processing (NLP)",
+   "url": "https://github.com/keon/awesome-nlp"
+  },
+  {
+   "name": "modelscope/FunClip",
+   "stars": 6732,
+   "updated": "2026-12-21",
+   "desc": "FunASR-powered video transcription, subtitle generation, and LLM-assisted clipping tool with a local Gradio UI.",
+   "url": "https://github.com/modelscope/FunClip"
+  },
+  {
+   "name": "ncase/trust",
+   "stars": 6376,
+   "updated": "2025-12-29",
+   "desc": "An interactive guide to the game theory of cooperation",
+   "url": "https://github.com/ncase/trust"
+  },
+  {
+   "name": "interplains/Zero-Breach-Toolkit",
+   "stars": 5618,
+   "updated": "2026-12-18",
+   "desc": "Free, offline checks for known mercenary spyware on Windows, Mac, Linux, iPhone and Android - plus the doors left open, suspicious links, emails, file",
+   "url": "https://github.com/interplains/Zero-Breach-Toolkit"
+  },
+  {
+   "name": "Astrosp/Awesome-OSINT-List",
+   "stars": 4824,
+   "updated": "2026-12-23",
+   "desc": "\ud83d\udce1 Comprehensive collection of OSINT tools for cybersecurity professionals, researchers, and bug bounty hunters. Topics: information gathering, reverse",
+   "url": "https://github.com/Astrosp/Awesome-OSINT-List"
+  },
+  {
+   "name": "0xor0ne/awesome-list",
+   "stars": 4370,
+   "updated": "2026-12-21",
+   "desc": "Cybersecurity oriented awesome list",
+   "url": "https://github.com/0xor0ne/awesome-list"
+  }
+ ],
+ "known": [
+  {
+   "name": "davidteather/TikTok-Api",
+   "stars": 6806,
+   "updated": "2026-11-28",
+   "desc": "The Unofficial TikTok API Wrapper In Python",
+   "url": "https://github.com/davidteather/TikTok-Api"
+  },
+  {
+   "name": "checkra1n/checkra1n ERR",
+   "stars": "?",
+   "updated": "",
+   "desc": "HTTP Error 404: Not Found",
+   "url": ""
+  },
+  {
+   "name": "opa334/Dopamine",
+   "stars": 7685,
+   "updated": "2026-12-22",
+   "desc": "Dopamine is a semi-untethered jailbreak for iOS 15 to 26(.0.1)",
+   "url": "https://github.com/opa334/Dopamine"
+  },
+  {
+   "name": "palera1n/palera1n",
+   "stars": 6781,
+   "updated": "2026-12-18",
+   "desc": "Jailbreak for A8 through A11, T2 devices, on iOS/iPadOS/tvOS 15.0, bridgeOS 5.0 and higher.",
+   "url": "https://github.com/palera1n/palera1n"
+  },
+  {
+   "name": "libimobiledevice/libimobiledevice",
+   "stars": 8452,
+   "updated": "2026-12-20",
+   "desc": "A cross-platform protocol library to communicate with iOS devices",
+   "url": "https://github.com/libimobiledevice/libimobiledevice"
+  },
+  {
+   "name": "sherlock-project/sherlock",
+   "stars": 124042,
+   "updated": "2026-12-23",
+   "desc": "Hunt down social media accounts by username across social networks",
+   "url": "https://github.com/sherlock-project/sherlock"
+  },
+  {
+   "name": "subzeroid/instagrapi",
+   "stars": 7299,
+   "updated": "2026-12-24",
+   "desc": "\ud83d\udd25 The fastest and powerful Python library for Instagram Private API 2026 with HikerAPI SaaS",
+   "url": "https://github.com/subzeroid/instagrapi"
+  }
+ ]
+}
