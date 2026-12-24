@@ -31,6 +31,8 @@
   <label><input type="checkbox" data-w="10" id="m-reboot">إعادة تشغيل أسبوعية (تمسح أي زرعٍ في الذاكرة/الكيرنل)</label>
   <label><input type="checkbox" data-w="10" id="m-prof">لا ملفات تعريف أو شهادات أو MDM مجهولة (Settings → General → About → Certificate Trust / VPN &amp; Device Management)</label>
   <label><input type="checkbox" data-w="5"  id="m-apps">تنزيل من App Store فقط + حذف تطبيقات لا تُستعمل</label>
+  <label><input type="checkbox" data-w="10" id="m-share">نظافة المشاركة: شارك العنصر المطلوب عبر 📤 وراجع نطاق المشاركة (ليست المكتبة كاملة)</label>
+  <label><input type="checkbox" data-w="10" id="m-mdm">جرد MDM/Profiles: اقرأ ما يخرج عبر الملفات التعريفية (VPN &amp; Device Management) — ملف مجهول = قناة دفع إعدادات كاملة</label>
 </fieldset>
 <button id="run">شغّل التدقيق الكامل</button>
 <div id="score"></div>
@@ -63,7 +65,25 @@ const surf={WebAssembly:typeof WebAssembly!=="undefined",SharedArrayBuffer:typeo
             WebGPU:typeof navigator!=="undefined"&&!!navigator.gpu};
 L("[probe 3] سطح الهجوم: "+JSON.stringify(surf));
 L("    ملاحظة: WebAssembly+JIT هما بوابة السلسلة ZD-2026-001 — وجودهما يعني وجوب التحديث المستمر","dim");
-window.__auditReport={ts:new Date().toISOString(),ua,ios,wk,jitRatio:+ratio.toFixed(2),surface:surf,manual:{},score:0,grade:""};
+// probe 4: سطح حصاد البيانات — فئات harvest:all المسحوبة بلا لمس الجهاز
+const dataSurf=[];
+if(navigator.clipboard&&navigator.clipboard.readText)dataSurf.push("clipboard");
+if(navigator.geolocation)dataSurf.push("geolocation");
+if(navigator.storage&&navigator.storage.estimate)dataSurf.push("storage");
+if(screen)dataSurf.push("screen");
+if(navigator.mediaDevices&&navigator.mediaDevices.enumerateDevices)dataSurf.push("devices");
+if(typeof Intl!=="undefined")dataSurf.push("timezone");
+if(navigator.getBattery)dataSurf.push("battery");
+L("[probe 4] سطح حصاد البيانات: "+dataSurf.length+" واجهات => "+dataSurf.join(", "));
+L("    كل واجهة = فئة بيانات يمكن للساحب سحبها دون لمس الجهاز (harvest:all)","dim");
+// probe 5: سطح تنفيذ الأوامر (eval:21*2+1 => 43 في جلستنا)
+let evalOpen=false; try{evalOpen=(Function("return 40+3")()===43);}catch(e){}
+L("[probe 5] سطح تنفيذ الأوامر (Function/eval): "+(evalOpen?"مفتوح — يمكن حقن أوامر اعتباطية":"مغلق"));
+// probe 6: سطح المنشأ/القناة — نفق C2 عام
+const origin=location.hostname;
+const tnl=/(trycloudflare|ngrok|tunnel|pages\.dev|github\.io|vercel|netlify)/.test(origin);
+L("[probe 6] منشأ الصفحة: "+origin+" => "+(tnl?"⚠ بنية يسهل على C2 الوصول إليها (نفق/CDN عام)":"✓ منشأ ليس من عائلة الأنفاق"));
+window.__auditReport={ts:new Date().toISOString(),ua,ios,wk,jitRatio:+ratio.toFixed(2),surface:surf,dataSurf,evalOpen,origin,originTunnel:tnl,manual:{},score:0,grade:""};
 document.getElementById("run").onclick=async()=>{
   let s=0;const rep=[];
   document.querySelectorAll("#manual input").forEach(cb=>{
