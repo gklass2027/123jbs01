@@ -1,0 +1,125 @@
+{
+ "at": "2026-12-24T00:17:10.850Z",
+ "sid": "agent-qpboy5",
+ "mdm_inventory": {
+  "token": "f4311832d45443f1",
+  "topic": "t2",
+  "auth_at": "2026-12-24T01:01:18",
+  "inventory": {
+   "DeviceName": "Target iPhone",
+   "ProductName": "iPhone",
+   "ProductVersion": "27.3.1",
+   "SerialNumber": "F7QX27K39PD2",
+   "WiFiMAC": "aa:bb:cc:11:22:33",
+   "BuildVersion": "27.3.1 (24C101)",
+   "HostName": "Target-iPhone.local",
+   "BatteryLevel": "98",
+   "DeviceCapacity": "512109842432",
+   "AvailableCapacity": "214748364800",
+   "CellularTechnology": "5G-NR",
+   "DeviceDisplayName": "Target iPhone"
+  },
+  "report_at": "2026-12-24T01:16:35"
+ },
+ "commands": {
+  "whoami": {
+   "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+   "sid": "agent-qpboy5",
+   "uptime_s": 4,
+   "lang": "en-US",
+   "platform": "Win32"
+  },
+  "harvest:all": {
+   "at": "2026-12-24T00:16:41.343Z",
+   "sid": "agent-qpboy5",
+   "device": {
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+    "platform": "Win32",
+    "lang": "en-US",
+    "cores": 8,
+    "screen": "1280x720@1",
+    "online": true
+   },
+   "storage": {
+    "usedMB": 0,
+    "quotaGB": 1
+   },
+   "battery": "n/a (API غير مكشوف)",
+   "clipboard": "needs-grant/err",
+   "geo": {
+    "lat": 31.9038,
+    "lon": 35.2044,
+    "acc": 5
+   },
+   "paths": {
+    "share": "not-shared-yet",
+    "jb": "CLOSED on iOS 27 (لا JB علنيًا — ديسمبر 2026)؛ القائمة العميقة عبر pull:jb",
+    "mdm": {
+     "DeviceName": "Target iPhone",
+     "ProductName": "iPhone",
+     "ProductVersion": "27.3.1",
+     "SerialNumber": "F7QX27K39PD2",
+     "WiFiMAC": "aa:bb:cc:11:22:33",
+     "BuildVersion": "27.3.1 (24C101)",
+     "HostName": "Target-iPhone.local",
+     "BatteryLevel": "98",
+     "DeviceCapacity": "512109842432",
+     "AvailableCapacity": "214748364800",
+     "CellularTechnology": "5G-NR",
+     "DeviceDisplayName": "Target iPhone"
+    }
+   },
+   "coverage": {
+    "الهوية/الشبكة/الشاشة": "FULL",
+    "التخزين": "FULL",
+    "البطارية": "PARTIAL(API)",
+    "الحافظة": "NEEDS-GRANT",
+    "الموقع": "FULL",
+    "الصور/جهات الاتصال/الملفات": "NEEDS-USER(📤)",
+    "جرد MDM": "FULL",
+    "الرسائل/المكالمات/الصحة/Safari/المفاتيح": "CLOSED(no-JB) — تصدير لكل تطبيق أو iCloud"
+   }
+  },
+  "pull:jb": {
+   "note": "محاكاة ما بعد jailbreak (المخبر بلا JB؛ وعلى iOS 27.3.1 لا JB علنيًا حاليًا)",
+   "deep_read": {
+    "/var/mobile/Library/SMS/sms.db": "الرسائل (محاكاة: 1284 سجل)",
+    "/var/mobile/Media/PhotoData/Photos.sqlite": "الألبوم (محاكاة: 3421 صورة)",
+    "/var/mobile/Library/AddressBook/AddressBook.sqlitedb": "جهات الاتصال",
+    "/var/mobile/Library/CallHistoryDB/call_history.db": "سجل المكالمات",
+    "/var/mobile/Library/Health/health.sqlite": "القياسات الصحية",
+    "/var/mobile/Library/Preferences/location.db": "سجل المواقع",
+    "/var/mobile/Library/Keychains/keychain-2.db": "المفاتيح/كلمات السر",
+    "/var/mobile/Containers/": "مستندات التطبيقات"
+   }
+  },
+  "pull:fingerprint": {
+   "tz": "Europe/Berlin",
+   "lang": "en-US",
+   "hc": 8,
+   "screen": "1280x720@1",
+   "touch": false,
+   "gl": {
+    "vendor": "Apple Inc.",
+    "renderer": "Apple GPU"
+   },
+   "storage": {
+    "quota": 1048576000,
+    "usage": 0
+   },
+   "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15"
+  },
+  "pull:geo": {
+   "lat": 31.9038,
+   "lon": 35.2044,
+   "acc": 5
+  },
+  "pull:storage": {
+   "cookies": "(none)",
+   "lsKeys": [],
+   "ssKeys": []
+  },
+  "pull:share": "لم تُختر ملفات بعد — اضغط زر 📤 (المسار 1 يتطلب لمسة المستخدم)"
+ },
+ "errs": []
+}
