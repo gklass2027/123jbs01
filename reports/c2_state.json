@@ -23,14 +23,14 @@
   },
   "default": {
     "type": "posture-audit",
-    "at": "2026-12-24T01:11:15",
+    "at": "2026-12-24T01:26:45",
     "last": {
       "type": "posture-audit",
-      "ts": "2026-12-24T00:11:14.145Z",
+      "ts": "2026-12-24T00:26:43.740Z",
       "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
       "ios": "?",
       "wk": "27.2",
-      "jitRatio": 1.89,
+      "jitRatio": 1.86,
       "surface": {
         "WebAssembly": true,
         "SharedArrayBuffer": false,
@@ -46,8 +46,10 @@
       "evalOpen": true,
       "origin": "127.0.0.1",
       "originTunnel": false,
+      "fpCount": 4,
+      "deepOpen": 3,
       "manual": {
-        "checked": 110,
+        "checked": 120,
         "extra": 5,
         "total": 100,
         "grade": "A — محصّن"

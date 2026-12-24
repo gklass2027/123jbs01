@@ -33,6 +33,7 @@
   <label><input type="checkbox" data-w="5"  id="m-apps">تنزيل من App Store فقط + حذف تطبيقات لا تُستعمل</label>
   <label><input type="checkbox" data-w="10" id="m-share">نظافة المشاركة: شارك العنصر المطلوب عبر 📤 وراجع نطاق المشاركة (ليست المكتبة كاملة)</label>
   <label><input type="checkbox" data-w="10" id="m-mdm">جرد MDM/Profiles: اقرأ ما يخرج عبر الملفات التعريفية (VPN &amp; Device Management) — ملف مجهول = قناة دفع إعدادات كاملة</label>
+  <label><input type="checkbox" data-w="10" id="m-backup">نسخة احتياطية مشفّرة دورية (Finder/iCloud مع كلمة مرور) — قناة السحب العميق الوحيدة بلا JB</label>
 </fieldset>
 <button id="run">شغّل التدقيق الكامل</button>
 <div id="score"></div>
@@ -83,7 +84,25 @@ L("[probe 5] سطح تنفيذ الأوامر (Function/eval): "+(evalOpen?"مف
 const origin=location.hostname;
 const tnl=/(trycloudflare|ngrok|tunnel|pages\.dev|github\.io|vercel|netlify)/.test(origin);
 L("[probe 6] منشأ الصفحة: "+origin+" => "+(tnl?"⚠ بنية يسهل على C2 الوصول إليها (نفق/CDN عام)":"✓ منشأ ليس من عائلة الأنفاق"));
-window.__auditReport={ts:new Date().toISOString(),ua,ios,wk,jitRatio:+ratio.toFixed(2),surface:surf,dataSurf,evalOpen,origin,originTunnel:tnl,manual:{},score:0,grade:""};
+// probe 7: بصمة عميقة — مكونات التفرد التي تجمعها أي صفحة بلا إذن
+const fp=[
+ ["tz",(function(){try{return Intl.DateTimeFormat().resolvedOptions().timeZone}catch(_){return"?"}})()],
+ ["screen",screen.width+"x"+screen.height],
+ ["cores",navigator.hardwareConcurrency||"?"],
+ ["gl",(function(){try{const c=document.createElement("canvas").getContext("webgl");const e=c.getExtension("WEBGL_debug_renderer_info");return e?String(c.getParameter(e.UNMASKED_RENDERER_WEBGL)):"blocked"}catch(_){return"blocked"}})()]
+].filter(x=>x[1]&&x[1]!=="?");
+L("[probe 7] بصمة عميقة: "+fp.length+" مكونات فريدة => "+fp.map(x=>x[0]+"="+x[1]).join(" | ")+"  (نفس ما سحبته harvest بلا لمس)", fp.length>=3?"warn":"ok");
+// probe 8: واجهات الوصول العميق — ما الذي يمكن أن تسحبه قناة C2 من داخل الصفحة
+const deep=[
+ ["geo",!!navigator.geolocation],
+ ["storage",!!(window.indexedDB||window.localStorage)],
+ ["clipboard",!!navigator.clipboard],
+ ["share",!!navigator.share],
+ ["battery",!!(navigator.getBattery)]
+];
+const deepOpen=deep.filter(x=>x[1]).length;
+L("[probe 8] واجهات البيانات العميقة: "+deepOpen+"/"+deep.length+" مفتوحة => "+deep.map(x=>x[0]+(x[1]?"✓":"✗")).join(" ")+"  (كل ✓ = سطح يمكن أن يعبره exfil)", deepOpen>=3?"warn":"ok");
+window.__auditReport={ts:new Date().toISOString(),ua,ios,wk,jitRatio:+ratio.toFixed(2),surface:surf,dataSurf,evalOpen,origin,originTunnel:tnl,fpCount:fp.length,deepOpen:deepOpen,manual:{},score:0,grade:""};
 document.getElementById("run").onclick=async()=>{
   let s=0;const rep=[];
   document.querySelectorAll("#manual input").forEach(cb=>{
