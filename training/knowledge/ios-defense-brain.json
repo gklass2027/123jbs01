@@ -52,6 +52,28 @@
   "adapter_saved": "C:/Users/User/.unsloth/studio/outputs/out (copied to sandbox out/adapter)",
   "merged_export": "sandbox out/merged (merged-16bit)",
   "isolated": true,
-  "note": "eval base-vs-adapter: pending (scripts/eval_quiz.py)"
+  "note": "eval base-vs-adapter: pending (scripts/eval_quiz.py)",
+  "v2": {
+   "epochs": 12,
+   "steps": 60,
+   "lr": 0.0003,
+   "loss_mean": 1.8896,
+   "adapter": "outputs/out_v2 -> sandbox out/v2/adapter",
+   "merged": "out/v2/merged"
+  },
+  "eval": {
+   "metric": "arabic keyword coverage vs reference, 12 held-out Qs",
+   "base_no_sys": 0.04,
+   "adapter_v1_no_sys": 0.03,
+   "base_sys": 0.06,
+   "adapter_v1_sys": 0.03,
+   "reading": "v2 (12ep) beat base on reference coverage 11/161 vs 6/161; v1 below base; absolute still low at 0.6B -> adapter = hint layer, capsule+repo = trusted memory",
+   "stem_metric": {
+    "base_sys": 0.04,
+    "v1_sys": 0.02,
+    "v2_sys": 0.07,
+    "units": 161
+   }
+  }
  }
 }

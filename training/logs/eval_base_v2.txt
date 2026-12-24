@@ -1,0 +1,314 @@
+### Q1: جهاز يعيد التشغيل أسبوعياً بلا سبب مع استهلاك بطارية أعلى بلا تفسير. ما أول خطوة؟
+--- stdout ---
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+2026-12-24 02:05:50 [warning  ] Falling back to all visible GPUs; model may not fit: model=Qwen/Qwen3-0.6B selected=[0] usable_gb=1.98 required_gb=2.438 multi_gpu_overhead=0.85
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+==((====))==  Unsloth 2026.12.15: Fast Qwen3 patching. Transformers: 5.5.4.
+   \\   /|    NVIDIA GeForce RTX 5070 Ti. Num GPUs = 1. Max memory: 15.894 GB. Platform: Windows.
+O^O/ \_/ \    Torch: 2.13.0+cu130. CUDA: 12.0. CUDA Toolkit: 13.0. Triton: 3.7.1
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = True]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Assistant:
+أول خطوة في هذه الحالة، التي تشير إلى أن الهاتف يعيد التشغيل أسبوعياً، وينتج عن ذلك من خلال تقليل استهلاك بطارية الهاتف. من خلال هذا التأثير، يُلاحظ أن الهاتف قد يكون في حالة استرداد أو توقف تشغيله بشكل طبيعي، مما قد يشير إلى أن الهاتف قد يواجه بعض المشكلات التكنولوجية المهمة مثل التلفاز أو التحميل المزمن. من خلال هذه الأسباب، يُمكن التحقق من وجود أي مخاطر قد تسبب هذه الأعراض.
+
+--- stderr(tail) ---
+d by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Both `max_new_tokens` (=220) and `max_length`(=40960) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+======================================================================
+### Q2: ظهر profile في VPN & Device Management لم تنزّله. ما القرار؟
+--- stdout ---
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+2026-12-24 02:06:15 [warning  ] Falling back to all visible GPUs; model may not fit: model=Qwen/Qwen3-0.6B selected=[0] usable_gb=1.95 required_gb=2.438 multi_gpu_overhead=0.85
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+==((====))==  Unsloth 2026.12.15: Fast Qwen3 patching. Transformers: 5.5.4.
+   \\   /|    NVIDIA GeForce RTX 5070 Ti. Num GPUs = 1. Max memory: 15.894 GB. Platform: Windows.
+O^O/ \_/ \    Torch: 2.13.0+cu130. CUDA: 12.0. CUDA Toolkit: 13.0. Triton: 3.7.1
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = True]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Assistant:
+الحالة التي تظهر في **VPN & Device Management** (VDM) لم تُحدث أي تغيير في البيانات أو الإعدادات. إذا كان هذا يشير إلى أن **المستخدم لم يُحدث أي تغيير في الحسابات أو البيانات** (مثل التحديثات أو التحديثات المحدثة) في الوقت الذي تُطلب فيه، فإن القرار يعتمد على الأدلة المتبعة:
+
+- **البيانات**: إذا كانت البيانات قد تغيرت (مثل إصدار نظام التشغيل أو نظام التشغيل المحدث)، فإن التحديثات قد تكون غير مفيدة.
+- **الإعدادات**: إذا كانت الإعدادات قد تغيرت (مثل تغييرات في الملفات أو التخصيصات)، فإن التحديثات قد تكون غير مفيدة.
+
+إذا كنت ترغب في معرفة **الأفضلية (التحديثات)** لمستخدمين في الوقت الذي تواجهه هذه الحالة، يمكن توضيح الأدلة المذكورة في الم
+
+--- stderr(tail) ---
+d by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Both `max_new_tokens` (=220) and `max_length`(=40960) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+======================================================================
+### Q3: لماذا لا يكفي إغلاق نافذة المتصفح لحماية الجهاز؟
+--- stdout ---
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+2026-12-24 02:06:40 [warning  ] Falling back to all visible GPUs; model may not fit: model=Qwen/Qwen3-0.6B selected=[0] usable_gb=1.95 required_gb=2.438 multi_gpu_overhead=0.85
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+==((====))==  Unsloth 2026.12.15: Fast Qwen3 patching. Transformers: 5.5.4.
+   \\   /|    NVIDIA GeForce RTX 5070 Ti. Num GPUs = 1. Max memory: 15.894 GB. Platform: Windows.
+O^O/ \_/ \    Torch: 2.13.0+cu130. CUDA: 12.0. CUDA Toolkit: 13.0. Triton: 3.7.1
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = True]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Assistant:
+إذن، لا يكفي إغلاق نافذة المتصفح لحماية الجهاز بشكل كامل. إليك الأسباب التي تجعل ذلك غير مناسب:
+
+1. **النافذة المتصفح تحمّل البيانات بشكل محدود**: 
+   - عندما تفتح نافذة المتصفح، فإن التحيز يبدأ بتحديث نظام التشغيل وتحديث مهام المتصفح. هذا يشمل تحديثات نظام التشغيل (مثل iOS أو Android) وتحديثات البرامج (مثل التطبيقات) التي تستخدم المتصفح. 
+   - هذه التحديثات تُستخدم لحماية بيانات المستخدم من خلال التشفير والمستندات المخفية.
+
+2. **البيانات التي تبقى على الجهاز**: 
+   - حتى لو تغلقت النافذة، فإن البيانات التي تبقى على الجهاز (مثل الرسائل، الملفات، والتطبيقات) لا تُغادر النافذة. هذه البيانات قد تظل على الجهاز وتع
+
+--- stderr(tail) ---
+d by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Both `max_new_tokens` (=220) and `max_length`(=40960) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+======================================================================
+### Q4: ما وظيفة probe 7 ولماذا يقلل عدّه للمكوّنات أهمية؟
+--- stdout ---
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+2026-12-24 02:07:04 [warning  ] Falling back to all visible GPUs; model may not fit: model=Qwen/Qwen3-0.6B selected=[0] usable_gb=2.0 required_gb=2.438 multi_gpu_overhead=0.85
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+==((====))==  Unsloth 2026.12.15: Fast Qwen3 patching. Transformers: 5.5.4.
+   \\   /|    NVIDIA GeForce RTX 5070 Ti. Num GPUs = 1. Max memory: 15.894 GB. Platform: Windows.
+O^O/ \_/ \    Torch: 2.13.0+cu130. CUDA: 12.0. CUDA Toolkit: 13.0. Triton: 3.7.1
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = True]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Assistant:
+Probe 7 (بالإنجليس "Probe 7") هو معدن معدني يتم استخدامه في أجهزة ذكاء البناء (مثل أجهزة الاستشعار) لتعزيز أداء الشبكات. يقلل عدّه من أهمية المكوّنات بشكل عام لأنه يُقلل من تأثير الاحتباس (الخلاط) الذي يُحدث في الأجهزة الإلكترونية. هذا التأثير يُؤثر على الأداء والكفاءة في الأجهزة الإلكترونية.
+
+--- stderr(tail) ---
+d by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Both `max_new_tokens` (=220) and `max_length`(=40960) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+======================================================================
+### Q5: هدف عالي الخطورة يطلب أقصى عزل. ما الإعداد الجذري؟
+--- stdout ---
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+2026-12-24 02:07:27 [warning  ] Falling back to all visible GPUs; model may not fit: model=Qwen/Qwen3-0.6B selected=[0] usable_gb=2.0 required_gb=2.438 multi_gpu_overhead=0.85
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+==((====))==  Unsloth 2026.12.15: Fast Qwen3 patching. Transformers: 5.5.4.
+   \\   /|    NVIDIA GeForce RTX 5070 Ti. Num GPUs = 1. Max memory: 15.894 GB. Platform: Windows.
+O^O/ \_/ \    Torch: 2.13.0+cu130. CUDA: 12.0. CUDA Toolkit: 13.0. Triton: 3.7.1
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = True]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Assistant:
+إذا كان هناك إجراءات عازل تهدف إلى تقليل أثر الإشعات أو الاتصالات بشكل كبير، فإن الإعداد الجذري قد يكون من خلال التحديد التوجدي للمواصفات مثل:
+
+- تغيير الإعدادات بشكل مسبقًا (مثل التأكيد على عدم إدخال بيانات معينة).
+- استخدام التحقيقات التكنولوجية (مثل إرسال إرسال إلكترونيات بسيط).
+- إجراءات مساعدة في التحديدات المسبق (مثل تأكيد التحديدات قبل إدخال البيانات).
+
+لكن، إذا كان هناك أية تغييرات عامة تُظهر في مختبر العزل (مثل التحديدات المسبق أو التحديدات التلقائية)، فإن الإجراءات الجذري قد تشمل:
+
+- إعداد الاتصالات المسبق (مثل إرسال إرسال إلكترونيات بسيط).
+- إعداد الاتصال
+
+--- stderr(tail) ---
+d by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Both `max_new_tokens` (=220) and `max_length`(=40960) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+======================================================================
+### Q6: ما الحد الذي بعده تُمنح درجة A؟
+--- stdout ---
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+2026-12-24 02:07:51 [warning  ] Falling back to all visible GPUs; model may not fit: model=Qwen/Qwen3-0.6B selected=[0] usable_gb=1.99 required_gb=2.438 multi_gpu_overhead=0.85
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+==((====))==  Unsloth 2026.12.15: Fast Qwen3 patching. Transformers: 5.5.4.
+   \\   /|    NVIDIA GeForce RTX 5070 Ti. Num GPUs = 1. Max memory: 15.894 GB. Platform: Windows.
+O^O/ \_/ \    Torch: 2.13.0+cu130. CUDA: 12.0. CUDA Toolkit: 13.0. Triton: 3.7.1
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = True]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Assistant:
+الحد الذي يمنح درجة A في المختبر العزل (Apple) هو **100%**. هذا الطلب يُحدد من خلال التعليمات المُقدمة من المختبر العزل، حيث يتم التأكد من أن الطلاب يمتلكون المهارات الأساسية في التحيز والحماية من البيانات.
+
+--- stderr(tail) ---
+d by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Both `max_new_tokens` (=220) and `max_length`(=40960) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+======================================================================
+### Q7: ماذا يعني أن beacon قيس 513 ثم 538 بايت؟
+--- stdout ---
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+2026-12-24 02:08:14 [warning  ] Falling back to all visible GPUs; model may not fit: model=Qwen/Qwen3-0.6B selected=[0] usable_gb=2.0 required_gb=2.438 multi_gpu_overhead=0.85
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+==((====))==  Unsloth 2026.12.15: Fast Qwen3 patching. Transformers: 5.5.4.
+   \\   /|    NVIDIA GeForce RTX 5070 Ti. Num GPUs = 1. Max memory: 15.894 GB. Platform: Windows.
+O^O/ \_/ \    Torch: 2.13.0+cu130. CUDA: 12.0. CUDA Toolkit: 13.0. Triton: 3.7.1
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = True]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Assistant:
+Beacon القيس 513 و Beacon القيس 538 بايت (الإنجليزية: 513 and 538 bytes) في الأجهزة المحمولة (مثل iPhones) يشير إلى **حجم التخزين المحدد في النظام**. 
+
+- **Beacon 513**: يشير إلى حجم الملف المحدد في نظام التشغيل (مثل نظام iOS) والذي يحتوي على البيانات المحددة (مثل الملفات المحمولة، الملفات الصوتية، أو الملفات المهمة) ويعتمد على عدد الملفات داخل النظام.
+
+- **Beacon 538**: يشير إلى حجم الملف المحدد في نظام التشغيل (مثل نظام iOS) والذي يحتوي على البيانات المحددة (مثل الملفات المحمولة، الملفات الصوتية، أو الملفات المهمة) ويعتمد على عدد الملفات داخل النظام.
+
+يتم التعرف على هذه الإصدارات عبر **
+
+--- stderr(tail) ---
+d by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Both `max_new_tokens` (=220) and `max_length`(=40960) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+======================================================================
+### Q8: ما المتجهات الثلاثة التي تبقى CLOSED بلا مضاد ويب؟
+--- stdout ---
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+2026-12-24 02:08:38 [warning  ] Falling back to all visible GPUs; model may not fit: model=Qwen/Qwen3-0.6B selected=[0] usable_gb=2.0 required_gb=2.438 multi_gpu_overhead=0.85
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+==((====))==  Unsloth 2026.12.15: Fast Qwen3 patching. Transformers: 5.5.4.
+   \\   /|    NVIDIA GeForce RTX 5070 Ti. Num GPUs = 1. Max memory: 15.894 GB. Platform: Windows.
+O^O/ \_/ \    Torch: 2.13.0+cu130. CUDA: 12.0. CUDA Toolkit: 13.0. Triton: 3.7.1
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = True]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Assistant:
+الإجابة على سؤال "ما المتجهات الثلاثة التي تبقى CLOSED بلا مضاد ويب؟" يجب أن تكون مُوضَّحة بشكل واضح ووضوح. 
+
+**الإجابة:**
+
+التجهات الثلاثة التي تبقى **CLOSED** دون مضاد (مثل: التشفير المُستند إلى معايير مثل "التجهّد المُستند إلى أمن البيانات" أو "التجهّد المُستند إلى الـ "Secure" أو "Secure" في أمن iPhone وiOS) هي:
+
+1. **التجهّد المُستند إلى الـ "Secure"** (مثل: التشفير المُستند إلى أمن البيانات).
+2. **التجهّد المُستند إلى "الإصدار"** (مثل: إصدار التطبيقات المُستند إلى أمن البيانات).
+3. **التجهّد المُستند إلى "التصنيف"** (
+
+--- stderr(tail) ---
+d by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Both `max_new_tokens` (=220) and `max_length`(=40960) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+======================================================================
+### Q9: لماذا تحديث CVE-2026-23029 خلال يومين يغيّر استراتيجيتنا؟
+--- stdout ---
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+2026-12-24 02:09:02 [warning  ] Falling back to all visible GPUs; model may not fit: model=Qwen/Qwen3-0.6B selected=[0] usable_gb=2.0 required_gb=2.438 multi_gpu_overhead=0.85
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+==((====))==  Unsloth 2026.12.15: Fast Qwen3 patching. Transformers: 5.5.4.
+   \\   /|    NVIDIA GeForce RTX 5070 Ti. Num GPUs = 1. Max memory: 15.894 GB. Platform: Windows.
+O^O/ \_/ \    Torch: 2.13.0+cu130. CUDA: 12.0. CUDA Toolkit: 13.0. Triton: 3.7.1
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = True]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Assistant:
+الإجابة على هذا السؤال بشكل دقيق ومستند على الأدلة الموثقة:
+
+**أيام التحديثات لـ CVE-2026-23029 قد تؤثر على استراتيجيات أمنية التحيز.**  
+أيام التحديثات لـ CVE-2026-23029 قد تؤثر على استراتيجيات أمنية التحيز. هذه التحديثات قد تؤدي إلى تحسينات في الأمن أو إجراءات مكافحة التهديد بشكل مفاجئ. هذا التحديث قد يساعد في تقليل أثر التهديدات بشكل كبير. كما أن التحديثات قد تُحدث تغييرات في كيفية التعامل مع المعلومات المضيفة، مما يساعد في الحد من الأضرار.  
+
+لذلك، تحدثت استراتيجيات أمنية التحيز لـ CVE-2026-23029 بشكل مفاجئ.
+
+--- stderr(tail) ---
+d by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Both `max_new_tokens` (=220) and `max_length`(=40960) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+======================================================================
+### Q10: تطبيق جانبي بشهادة مجهولة - ما دورة الثقة؟
+--- stdout ---
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+2026-12-24 02:09:26 [warning  ] Falling back to all visible GPUs; model may not fit: model=Qwen/Qwen3-0.6B selected=[0] usable_gb=2.0 required_gb=2.438 multi_gpu_overhead=0.85
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+==((====))==  Unsloth 2026.12.15: Fast Qwen3 patching. Transformers: 5.5.4.
+   \\   /|    NVIDIA GeForce RTX 5070 Ti. Num GPUs = 1. Max memory: 15.894 GB. Platform: Windows.
+O^O/ \_/ \    Torch: 2.13.0+cu130. CUDA: 12.0. CUDA Toolkit: 13.0. Triton: 3.7.1
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = True]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Assistant:
+تطبيق جانبي بشهادة مجهولة (أي التطبيقات المجهولة) يُعدّ أداة مُثبتة في نظام التشغيل (مثل نظام Android أو iOS) بشكل مؤكد. هذه التطبيقات تُعتبر من ضمن أجهزة التطبيقات المثبتة على نظام التشغيل. 
+
+في المختبرات العزل (مثل مختبرات مثل "Certikey" أو "SecureTest"), تُقيّم هذه التطبيقات من خلال التأكد من أنها تُعدّ ضمن قائمة الأدوات المثبتة على النظام. 
+
+لإجابة على سؤال "ما دورة الثقة؟" (ما هي فترة الاتصال مع المجهولة)، تُحسب أن هذه التطبيقات تُعتبر من ضمن أجهزة التطبيقات المثبتة على نظام التشغيل. 
+
+في المختبرات العزل، تُقيّم هذه التطبيقات من خلال التأكد من أنها تُعدّ ضمن قائمة الأدوات
+
+--- stderr(tail) ---
+d by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Both `max_new_tokens` (=220) and `max_length`(=40960) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+======================================================================
+### Q11: بعد DFU، ما مصدر البيانات الموثوق؟
+--- stdout ---
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+2026-12-24 02:09:51 [warning  ] Falling back to all visible GPUs; model may not fit: model=Qwen/Qwen3-0.6B selected=[0] usable_gb=1.95 required_gb=2.438 multi_gpu_overhead=0.85
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+==((====))==  Unsloth 2026.12.15: Fast Qwen3 patching. Transformers: 5.5.4.
+   \\   /|    NVIDIA GeForce RTX 5070 Ti. Num GPUs = 1. Max memory: 15.894 GB. Platform: Windows.
+O^O/ \_/ \    Torch: 2.13.0+cu130. CUDA: 12.0. CUDA Toolkit: 13.0. Triton: 3.7.1
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = True]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Assistant:
+بعد عملية DFU (Device Firmware Update) على نظام iPhone أو iOS، تأتي البيانات الموثوقة بعد تحديث النظام بشكل مباشر. يمكن تكوين بيانات موثقة عبر **مكالمة البريدية (Email)** أو **البيانات المحمولة (Data Transfer)**. 
+
+في المختبرات العازلة (مثل: Apple Labs)، تُحدد أن:
+
+- **البيانات الموثقة** تأتي من **البيانات المحمولة (Data Transfer)**.
+- **البيانات الموثقة** تُعدّ من **البيانات المحمولة (Data Transfer)**.
+
+إذا كنت ترغب في التفاصيل التفصيلية، يمكن توضيحها كما يلي:
+
+### ماذا هو مصدر البيانات الموثوق بعد DFU؟
+بعد عملية DFU، تأتي البيانات الموثقة من:
+
+- **المستخدم** (البيانات المحمولة).
+- **البيانات المحمولة**.
+
+هذه البيانات تُعدّ من **البيانات المحمولة (
+
+--- stderr(tail) ---
+d by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Both `max_new_tokens` (=220) and `max_length`(=40960) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+======================================================================
+### Q12: ما معادلة الحماية من هذه الجلسة؟
+--- stdout ---
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+2026-12-24 02:10:16 [warning  ] Falling back to all visible GPUs; model may not fit: model=Qwen/Qwen3-0.6B selected=[0] usable_gb=2.0 required_gb=2.438 multi_gpu_overhead=0.85
+Hardware detected: CUDA -- NVIDIA GeForce RTX 5070 Ti
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+==((====))==  Unsloth 2026.12.15: Fast Qwen3 patching. Transformers: 5.5.4.
+   \\   /|    NVIDIA GeForce RTX 5070 Ti. Num GPUs = 1. Max memory: 15.894 GB. Platform: Windows.
+O^O/ \_/ \    Torch: 2.13.0+cu130. CUDA: 12.0. CUDA Toolkit: 13.0. Triton: 3.7.1
+\        /    Bfloat16 = TRUE. FA [Xformers = 0.0.35. FA2 = True]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Assistant:
+الملخص:  
+الملخص: **الملخص**.
+
+--- stderr(tail) ---
+d by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Both `max_new_tokens` (=220) and `max_length`(=40960) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+
+======================================================================
